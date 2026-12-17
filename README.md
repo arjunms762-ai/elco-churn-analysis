@@ -47,6 +47,5 @@ A $20 offer to 1,000 month-to-month customers at a 30% save rate gives about $79
 ### Image 5
 ![Image 5](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20111016.png?raw=true)
 
-### Final dashboard
-![Dashboard](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20112000.png?raw=true)
+
 
