@@ -19,7 +19,7 @@ Month-to-month customers churn at 42.7%, versus 2.9% on two-year contracts.
 Electronic check users churn at 45.3%.
 
 ### Churn by tenure
-![Churn by tenure](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20111948.png?raw=true)
+![Churn by tenure](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20114614.png?raw=true)
 New customers (0 to 12 months) churn at 47.7%.
 
 ### Retention scenario
