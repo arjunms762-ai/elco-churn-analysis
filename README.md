@@ -11,7 +11,7 @@ Customer churn analysis using Python and Excel: finds why telecom customers leav
 ## Findings
 
 ### Churn by contract type
-![Churn by contract](churn-by-contract.png)
+![Churn by contract](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20111940.png?raw=true)
 Month-to-month customers churn at 42.7%, versus 2.9% on two-year contracts.
 
 ### Churn by payment method
