@@ -1,2 +1,30 @@
 # elco-churn-analysis
 Customer churn analysis using Python and Excel: finds why telecom customers leave, predicts churn with logistic regression, and models the ROI of a retention offer.
+
+## How I did it
+1. **Cleaned the data in Python:** fixed blank TotalCharges values and converted Churn to 1/0.
+2. **Found churn drivers:** compared churn rates by contract, payment method and tenure.
+3. **Built a model:** logistic regression to predict who will churn.
+4. **Built Excel pivot tables and a dashboard** to summarize the findings.
+5. **Built a scenario model** to test whether a retention offer pays off.
+
+## Findings
+
+### Churn by contract type
+![Churn by contract](churn-by-contract.png)
+Month-to-month customers churn at 42.7%, versus 2.9% on two-year contracts.
+
+### Churn by payment method
+![Churn by payment](churn-by-payment.png)
+Electronic check users churn at 45.3%.
+
+### Churn by tenure
+![Churn by tenure](churn-by-tenure.png)
+New customers (0 to 12 months) churn at 47.7%.
+
+### Retention scenario
+![Scenario](scenario.png)
+A $20 offer to 1,000 month-to-month customers at a 30% save rate gives about $79.6K net benefit.
+
+### Final dashboard
+![Dashboard](dashboard.png)
