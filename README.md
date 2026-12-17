@@ -23,7 +23,7 @@ Electronic check users churn at 45.3%.
 New customers (0 to 12 months) churn at 47.7%.
 
 ### Retention scenario
-![Scenario](scenario.png)
+![Scenario](https://github.com/arjunms762-ai/elco-churn-analysis/blob/main/Screenshot%202026-12-17%20112000.png?raw=true)
 A $20 offer to 1,000 month-to-month customers at a 30% save rate gives about $79.6K net benefit.
 
 ### Final dashboard
