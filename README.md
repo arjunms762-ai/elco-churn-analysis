@@ -27,5 +27,5 @@ New customers (0 to 12 months) churn at 47.7%.
 A $20 offer to 1,000 month-to-month customers at a 30% save rate gives about $79.6K net benefit.
 
 ### Final dashboard
-![Dashboard](images/Screenshot 2026-12-17 111924.png)
+![Dashboard](images/Screenshot%202026-12-17%20111924.png)
 
